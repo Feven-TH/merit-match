@@ -1,0 +1,14 @@
+{
+  "concurrency": 4,
+  "retries": 2,
+  "ai_enabled": false,
+  "include_terms": ["software", "engineering", "computer science", "data", "technology"],
+  "exclude_terms": ["senior", "staff engineer", "principal", "director"],
+  "opportunity_types": ["job", "internship", "scholarship"],
+  "sources": [
+    {"key": "example-greenhouse", "name": "Example Greenhouse", "kind": "greenhouse", "board": "replace-me", "organization": "Example", "enabled": false},
+    {"key": "example-lever", "name": "Example Lever", "kind": "lever", "board": "replace-me", "organization": "Example", "enabled": false},
+    {"key": "curated-scholarships", "name": "Curated scholarships", "kind": "curated", "path": "scholarships.example.json"},
+    {"key": "approved-website", "name": "Approved website", "kind": "website", "url": "https://example.org/careers", "approved": true, "enabled": false}
+  ]
+}
